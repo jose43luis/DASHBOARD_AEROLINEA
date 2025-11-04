@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documento vuelo </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+    <body>
+        <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="profile">
+                <div class="profile-pic">
+                    <img src="imagenes/perfil.jpg" alt="Profile" id="profileImg">
+                </div>
+                <h2>ALEX JOHNSON</h2>
+                <p>alex.johnson@gmail.com</p>
+            </div>
+
+            <ul class="menu">
+                <li class="menu-item ">
+                    <span class="icon"><img src="imagenes/icon-casa.png" alt="Dashboard" style="width: 20px; height: 20px;"></span>
+                    DASHBOARD
+                </li>
+                <li class="menu-item">
+                    <span class="icon"><img src="imagenes/icon-avion.png" alt="Flights" style="width: 20px; height: 20px;"></span>
+                    FLIGHTS
+                </li>
+                <li class="menu-item">
+                    <span class="icon"><img src="imagenes/icon-cartera.png" alt="Wallet" style="width: 20px; height: 20px;"></span>
+                    WALLET
+                </li>
+                <li class="menu-item">
+                    <span class="icon"><img src="imagenes/icon-reporte.png" alt="Reports" style="width: 20px; height: 20px;"></span>
+                    REPORTS
+                </li>
+                <li class="menu-item">
+                    <span class="icon"><img src="imagenes/icon-grafica.png" alt="Statistics" style="width: 20px; height: 20px;"></span>
+                    STATISTICS
+                </li>
+                <li class="menu-item">
+                    <span class="icon"><img src="imagenes/icon-conf.png" alt="Settings" style="width: 20px; height: 20px;"></span>
+                    SETTINGS
+                </li>
+            </ul>
+
+            <div class="active-users">
+                <h3>ACTIVE USERS</h3>
+                <div class="user-avatars">
+                    <div class="user-avatar"><img src="imagenes/user1.png" alt="User" id="user1Img"></div>
+                    <div class="user-avatar"><img src="imagenes/user2.png" alt="User" id="user2Img"></div>
+                    <div class="user-avatar"><img src="imagenes/user1.png" alt="User" id="user3Img"></div>
+                    <div class="user-avatar"><img src="imagenes/user2.png" alt="User" id="user4Img"></div>
+                    <div class="more-users">+70</div>
+                </div>
+            </div>
+
+            <div class="world-map">
+                <img src="imagenes/mapa.png" alt="World Map" id="worldMapImg">
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Flight Cards -->
+            <div class="flight-cards">
+                <div class="flight-card yellow">
+                    <div class="flight-info">
+                        <h3>Boeing 787</h3>
+                        <div class="price">$548</div>
+                    </div>
+                    <div class="plane-icon">
+                        <img src="imagenes/avion.png" alt="Plane" id="plane1Img">
+                    </div>
+                </div>
+
+                <div class="flight-card green">
+                    <div class="flight-info">
+                        <h3>Airbus 811</h3>
+                        <div class="price">$620</div>
+                    </div>
+                    <div class="plane-icon">
+                        <img src="imagenes/avion.png" alt="Plane" id="plane2Img">
+                    </div>
+                </div>
+
+                <div class="total-flights">
+                    <div>
+                        <h3>Total Flights</h3>
+                        <div class="number">850</div>
+                    </div>
+                    <div class="map-icon">
+                        <img src="imagenes/mapa.png" alt="Routes" id="mapRoutesImg">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Grid -->
+            <div class="content-grid">
+                <!-- Last Trips -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Last Trips</h2>
+                        <p>Overview of latest month</p>
+                    </div>
+                    <table class="trips-table">
+                        <thead>
+                            <tr>
+                                <th>Members</th>
+                                <th>Flight</th>
+                                <th>Total Members</th>
+                                <th>Ticket Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="member-info">
+                                        <div class="member-avatar">
+                                            <img src="imagenes/perfil.jpg" alt="John" id="johnImg">
+                                        </div>
+                                        <div class="member-details">
+                                            <h4>John Doe</h4>
+                                            <p>john@gmail.com</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Qatar</td>
+                                <td><div class="flight-badge">6</div></td>
+                                <td>$56k</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="member-info">
+                                        <div class="member-avatar">
+                                            <img src="imagenes/user2.png" alt="Martin" id="martinImg">
+                                        </div>
+                                        <div class="member-details">
+                                            <h4>Martin Loinass</h4>
+                                            <p>martin_loin@gmail.com</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Emirates</td>
+                                <td><div class="flight-badge">6</div></td>
+                                <td>$56k</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Statistics -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Statistics</h2>
+                    </div>
+                    <div style="height: 250px; position: relative;">
+                        <canvas id="myChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Grid -->
+            <div class="bottom-grid">
+                <!-- Flights Share -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Flights Share</h2>
+                    </div>
+                    <div style="height: 250px; position: relative; display: flex; align-items: center; justify-content: center;">
+                        <canvas id="donutChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Flights Schedule -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2>Flights Schedule</h2>
+                    </div>
+                    <div style="height: 250px; position: relative;">
+                        <canvas id="lineChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        // Función para manejar imágenes faltantes
+        function handleImageError(img) {
+            img.style.display = 'none';
+            img.parentElement.style.background = '#ddd';
+        }
+
+        // Agregar manejadores de error a todas las imágenes
+        document.querySelectorAll('img').forEach(img => {
+            img.onerror = function() { handleImageError(this); };
+        });
+
+        // Crear gráfico de estadísticas
+        const ctx = document.getElementById('myChart');
+        
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                datasets: [{
+                    label: '',
+                    data: [5, 7, 5, 4, 7, 6],
+                    backgroundColor: '#d4a54a',
+                    borderWidth: 0,
+                    borderRadius: 4,
+                    barThickness: 12
+                },
+                {
+                    label: '',
+                    data: [3, 6, 4, 5, 6, 5],
+                    backgroundColor: '#3d5a5c',
+                    borderWidth: 0,
+                    borderRadius: 4,
+                    barThickness: 12
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 7,
+                        ticks: {
+                            stepSize: 1,
+                            color: '#999',
+                            font: {
+                                size: 10
+                            }
+                        },
+                        grid: {
+                            display: false
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            color: '#999',
+                            font: {
+                                size: 11
+                            }
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+
+        // Crear gráfico de dona (Flights Share)
+        const donutCtx = document.getElementById('donutChart');
+        
+        new Chart(donutCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Section 1', 'Section 2', 'Section 3'],
+                datasets: [{
+                    data: [30, 40, 30],
+                    backgroundColor: [
+                        '#3d5a5c',
+                        '#e8b44f',
+                        '#4a9fa3'
+                    ],
+                    borderWidth: 0,
+                    cutout: '70%'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: true,
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        enabled: false
+                    }
+                }
+            }
+        });
+
+        // Crear gráfico de líneas (Flights Schedule)
+        const lineCtx = document.getElementById('lineChart');
+        
+        new Chart(lineCtx, {
+            type: 'line',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                datasets: [{
+                    label: '',
+                    data: [3, 2.5, 3.5, 3, 2, 2.5],
+                    borderColor: '#f5e6d3',
+                    backgroundColor: 'rgba(245, 230, 211, 0.3)',
+                    borderWidth: 2,
+                    tension: 0.4,
+                    pointRadius: 0,
+                    fill: true
+                },
+                {
+                    label: '',
+                    data: [2, 4, 2.5, 4.5, 5, 3.5],
+                    borderColor: '#d4a54a',
+                    backgroundColor: 'rgba(212, 165, 74, 0.2)',
+                    borderWidth: 2,
+                    tension: 0.4,
+                    pointRadius: 6,
+                    pointBackgroundColor: '#d4a54a',
+                    pointBorderColor: 'white',
+                    pointBorderWidth: 3,
+                    fill: true
+                },
+                {
+                    label: '',
+                    data: [4, 3, 2, 3, 4.5, 5],
+                    borderColor: '#8b9a9c',
+                    backgroundColor: 'rgba(139, 154, 156, 0.2)',
+                    borderWidth: 2,
+                    tension: 0.4,
+                    pointRadius: 0,
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: {
+                    intersect: false,
+                    mode: 'index'
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 6,
+                        ticks: {
+                            stepSize: 1,
+                            color: '#999',
+                            font: {
+                                size: 10
+                            }
+                        },
+                        grid: {
+                            display: false
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            color: '#999',
+                            font: {
+                                size: 11
+                            }
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        enabled: true,
+                        backgroundColor: '#3d5a5c',
+                        titleColor: 'white',
+                        bodyColor: 'white',
+                        padding: 10,
+                        borderRadius: 8,
+                        displayColors: false,
+                        callbacks: {
+                            title: function() {
+                               
+                            },
+                            label: function() {
+                               
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+    
+    </body>
+</html>
